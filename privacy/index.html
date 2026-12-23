@@ -3,105 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — QuietShuffle</title>
-  <meta name="description" content="QuietShuffle Privacy Policy: zero accounts, zero personal data collection, 100% offline audio playback.">
-  <style>
-    :root {
-      --bg: #07080B;
-      --card: #111319;
-      --border: rgba(255, 255, 255, 0.09);
-      --text: #ECEEF2;
-      --muted: #959DAD;
-      --amber: #E6C28B;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 24px 80px; }
-    nav {
-      display: flex; justify-content: space-between; align-items: center;
-      padding-bottom: 32px; border-bottom: 1px solid var(--border);
-    }
-    .brand {
-      font-family: Georgia, "New York", serif; font-size: 22px; font-weight: 600;
-      color: var(--text); text-decoration: none;
-    }
-    .links a {
-      color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 14px;
-    }
-    .links a:hover, .links a.active { color: var(--amber); }
-    h1 {
-      font-family: Georgia, "New York", serif; font-size: 34px; font-weight: 500;
-      margin: 40px 0 8px;
-    }
-    .updated { font-size: 13px; color: var(--muted); margin-bottom: 32px; }
-    h2 {
-      font-family: Georgia, "New York", serif; font-size: 20px; font-weight: 500;
-      color: var(--amber); margin: 32px 0 10px;
-    }
-    p, li { font-size: 15px; color: #D4D8E2; }
-    ul { padding-left: 20px; }
-    a { color: var(--amber); }
-    .box {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 18px 20px; margin: 24px 0;
-    }
-    footer {
-      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
-      font-size: 13px; color: var(--muted);
-    }
-  </style>
+  <title>Privacy Policy — Sleeplo (formerly QuietShuffle)</title>
+  <meta name="description" content="Sleeplo Privacy Policy: zero accounts, zero personal data collection, zero microphone access, and on-device audio playback.">
+  <link rel="canonical" href="https://ahriy.github.io/quietshuffle-site/privacy/">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="stylesheet" href="../assets/sleeplo.css">
 </head>
 <body>
-  <div class="wrap">
-    <nav>
-      <a class="brand" href="../">QuietShuffle</a>
-      <div class="links">
-        <a href="../">Home</a>
+  <div class="wrap-narrow">
+    <nav class="site-nav">
+      <a class="brand" href="../"><img src="../icon.png" alt="Sleeplo icon">Sleeplo</a>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../4-7-8-breathing-timer/">4-7-8 Breathing</a>
+        <a href="../brown-noise-generator/">Brown Noise Mixer</a>
         <a class="active" href="./">Privacy</a>
         <a href="../support/">Support</a>
       </div>
     </nav>
 
-    <h1>Privacy Policy</h1>
-    <div class="updated">Effective Date: December 8, 2026</div>
+    <section class="hero-left">
+      <div class="eyebrow">Effective Date: December 23, 2026</div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">Applies to Sleeplo: Sleep Well Tonight (formerly QuietShuffle) for iOS and this website.</p>
+    </section>
 
-    <div class="box">
-      <strong>Short version:</strong> QuietShuffle does not require an account, does not collect personal information, does not use advertising SDKs or IDFA tracking, and plays all bedtime audio 100% offline on your device.
+    <div class="card card-highlight" style="margin-bottom:28px;">
+      <p style="color:var(--text-soft);"><strong>Short version:</strong> Sleeplo does not require an account, does not collect personal information, does not access your microphone, does not use advertising SDKs or IDFA tracking, and runs all sound synthesis and playback locally on your device.</p>
     </div>
 
-    <h2>1. Information We Do Not Collect</h2>
-    <p>QuietShuffle is designed to work privately without knowing who you are. We do <strong>not</strong> collect:</p>
-    <ul>
-      <li>Your name, email address, phone number, or account credentials</li>
-      <li>Microphone recordings, sleep audio, health/biometric records, or location data</li>
-      <li>Advertising identifiers (IDFA) or cross-app tracking data</li>
-    </ul>
+    <article class="prose">
+      <h2>1. Information We Do Not Collect</h2>
+      <p>Sleeplo is designed to work privately without knowing who you are. We do <strong>not</strong> collect:</p>
+      <ul>
+        <li>Your name, email address, phone number, or account credentials</li>
+        <li>Microphone recordings, sleep audio, health/biometric records, or location data</li>
+        <li>Advertising identifiers (IDFA) or cross-app tracking data</li>
+      </ul>
 
-    <h2>2. Local On-Device Storage</h2>
-    <p>Your preferences—such as your preferred Night Guide, shuffle style, pace preset, session duration, ambient bed selection, and optional wind-down rhythm check-ins—are stored strictly on your device using Apple's local <code>UserDefaults</code>. Deleting the app removes this local data.</p>
+      <h2>2. Local On-Device Storage &amp; Apple On-Demand Resources</h2>
+      <p>Your preferences—such as your preferred voice, soundscape mix, sleep timer, pace preset, ambient tail duration, and optional wind-down check-ins—are stored strictly on your device using Apple's local <code>UserDefaults</code>. Additional Bedtime Stories, Yoga Nidra sessions, and Japanese voice packs are fetched directly from Apple's App Store servers via Apple On-Demand Resources (ODR) and cached locally for offline playback.</p>
 
-    <h2>3. Privacy-First Anonymous Diagnostics</h2>
-    <p>To understand aggregate product reliability and feature usage (for example, which shuffle style or voice is preferred), QuietShuffle uses <a href="https://telemetrydeck.com/privacy/" target="_blank" rel="noopener">TelemetryDeck</a>, an anonymized, GDPR-friendly analytics service. Signals are associated only with a one-way SHA-256 hash of a randomly generated per-install identifier and contain no personally identifiable information, no IP-based user profiles, and no cross-app tracking.</p>
+      <h2>3. Privacy-First Anonymous Diagnostics</h2>
+      <p>To understand aggregate reliability and which sleep modes are most helpful, Sleeplo uses <a href="https://telemetrydeck.com/privacy/" target="_blank" rel="noopener">TelemetryDeck</a>, an anonymized, GDPR-friendly analytics service. Signals are associated only with a one-way SHA-256 hash of a randomly generated per-install identifier and contain no personally identifiable information, no IP-based user profiles, and no cross-app tracking.</p>
 
-    <h2>4. In-App Purchases &amp; Subscriptions</h2>
-    <p>Optional QuietShuffle Plus subscriptions and one-time purchases are processed exclusively by Apple via StoreKit. We never receive or store your payment card, billing address, or Apple ID details.</p>
+      <h2>4. In-App Purchases &amp; Subscriptions</h2>
+      <p>Optional Sleeplo Plus subscriptions and Lifetime one-time purchases are processed exclusively by Apple via StoreKit 2. We never receive or store your payment card, billing address, or Apple Account details.</p>
 
-    <h2>5. Wellness Notice</h2>
-    <p>QuietShuffle is a general bedtime audio relaxation application and is not a medical device. It is not intended to diagnose, treat, cure, or prevent insomnia or any medical disorder.</p>
+      <h2>5. Wellness Notice</h2>
+      <p>Sleeplo is a general bedtime audio relaxation application and is not a medical device. It is not intended to diagnose, treat, cure, or prevent insomnia or any medical disorder.</p>
 
-    <h2>6. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:mytacat@gmail.com">mytacat@gmail.com</a>.</p>
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:mytacat@gmail.com">mytacat@gmail.com</a>.</p>
+    </article>
 
-    <footer>
-      © 2026 QuietShuffle · <a href="../support/">Support &amp; FAQ</a>
+    <footer class="site-footer">
+      <div class="footer-col">
+        <h4>Sleeplo</h4>
+        <a href="../">Overview</a>
+        <a href="https://apps.apple.com/app/id6842846057" target="_blank" rel="noopener">App Store (iOS)</a>
+        <a href="../support/">Support &amp; FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Free Online Tools</h4>
+        <a href="../brown-noise-generator/">Brown Noise &amp; Rain Mixer</a>
+        <a href="../4-7-8-breathing-timer/">4-7-8 Breathing Timer</a>
+        <a href="../power-nap-guide/">Power Nap Calculator</a>
+      </div>
     </footer>
+    <div class="footer-bottom">
+      <span>© 2026 Sleeplo by Zhe Liu (formerly QuietShuffle)</span>
+      <span><a href="mailto:mytacat@gmail.com">mytacat@gmail.com</a></span>
+    </div>
   </div>
 </body>
 </html>

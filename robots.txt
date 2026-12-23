@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahriy.github.io/quietshuffle-site/sitemap.xml
